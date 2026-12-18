@@ -9,9 +9,11 @@
 - **Mulk huquqi:** Davlat mulki.
 
 ## 2. Tarixiy ma'lumot
-- Qachon va kim tomonidan qurilgan?
-- Qanday o'zgarishlarni boshidan kechirgan?
-- Avvalgi restavratsiyalar (yili, kim bajargan):
+- **Ochiq manbalarda topilgani:** "Asrlar naqshi" pannosi, uning muallifi va qaysi binoda ekani haqida ochiq manba topilmadi.
+- **Kontekst:** O'zbekistonda mozaika 1960-yillardan, ayniqsa Toshkent zilzilasidan keyin, jamoat binolarida keng tarqalgan [8].
+- **Qayerdan qidirish kerak?** Toshkent mozaikalari loyihasi (mosaic.tashkent.uz), Badiiy akademiya arxivi, Samarqand viloyati madaniy meros boshqarmasidagi obyekt hisob kartochkasi.
+
+> Ochiq manbalar asosida, 2026-12-18. Har bir fakt asl manbadan tekshirilishi kerak.
 
 ## 3. Hozirgi holati
 - Konstruksiyalar:
@@ -33,3 +35,4 @@
 
 ## 6. Manbalar
 - Vazirlar Mahkamasining 2019-yil 4-oktabrdagi 846-son qarori, 1-ilova — https://lex.uz/docs/-4543266
+- [8] Mozaika (Vikipediya) — https://uz.wikipedia.org/wiki/Mozaika

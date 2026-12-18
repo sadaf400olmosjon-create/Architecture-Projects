@@ -9,9 +9,12 @@
 - **Mulk huquqi:** Davlat mulki. “Samarqand” davlat muzey-qoʻriqxonasi operativ boshqaruv huquqi asosida
 
 ## 2. Tarixiy ma'lumot
-- Qachon va kim tomonidan qurilgan?
-- Qanday o'zgarishlarni boshidan kechirgan?
-- Avvalgi restavratsiyalar (yili, kim bajargan):
+- **Uy-muzey:** Sadriddin Ayniy yodgorlik uy-muzeyi Registon ko'chasi, 7 "B" uyda joylashgan. Muzey sayti uning 1964-yilgi hukumat qarori asosida 1967-yil 19-mayda ochilganini yozadi [4].
+- **Ayniy bu uyda:** muzey ma'lumotiga ko'ra, ayvon yonidagi birinchi ish xonasida Ayniy 1923–1937-yillarda ishlagan. "Naqshinkor" mehmonxonasi ham saqlangan [4]. Uyda qancha yashagani haqida manbalar turlicha yozadi: muzey sayti 1954-yil may boshigacha deydi, boshqa manba esa 1917–1952-yillar deb ko'rsatadi [4][5].
+- **Xavf:** Vikipediya Ozodlik radiosining tojik xizmatiga tayanib, bir paytlar uyni buzish xavfi borligini xabar qilgan [6]. Hozirgi holatini joyida tekshirish kerak.
+- **Topilmagan ma'lumotlar:** uyning birinchi egasi Xushkomilboy kim bo'lgani (bu nom faqat milliy ro'yxatda uchraydi), qurilish yili, Ayniyga qanday o'tgani.
+
+> Ochiq manbalar asosida, 2026-12-18. Har bir fakt asl manbadan tekshirilishi kerak.
 
 ## 3. Hozirgi holati
 - Konstruksiyalar:
@@ -33,3 +36,6 @@
 
 ## 6. Manbalar
 - Vazirlar Mahkamasining 2019-yil 4-oktabrdagi 846-son qarori, 1-ilova — https://lex.uz/docs/-4543266
+- [4] Sadriddin Ayniy uy-muzeyi (Samarqand muzey-qo'riqxonasi) — https://samarkandmuseum.uz/en/muzei-dlya-menyu/house-museum-of-sadriddin-ayni
+- [5] Sadriddin Ayni House Museum — https://ea-travel.uz/sadriddin-ayni-house-museum
+- [6] Sadriddin Ayni (Vikipediya) — https://en.wikipedia.org/wiki/Sadriddin_Ayni

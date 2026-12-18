@@ -9,9 +9,11 @@
 - **Mulk huquqi:** Davlat mulki.
 
 ## 2. Tarixiy ma'lumot
-- Qachon va kim tomonidan qurilgan?
-- Qanday o'zgarishlarni boshidan kechirgan?
-- Avvalgi restavratsiyalar (yili, kim bajargan):
+- **Ochiq manbalarda topilgani:** 1975-yilgi memorial lavha haqida alohida ochiq manba topilmadi.
+- **Bog'liq ma'lumot:** Ayniyning Registon ko'chasidagi uyi va u yerda yashagan yillari haqida "Xushkomilboy (Ayniy) uyi" pasportiga qarang [4].
+- **Qayerdan qidirish kerak?** Lavhaning matni va muallifini joyida suratga olish, muzey-qo'riqxona arxivi.
+
+> Ochiq manbalar asosida, 2026-12-18. Har bir fakt asl manbadan tekshirilishi kerak.
 
 ## 3. Hozirgi holati
 - Konstruksiyalar:
@@ -33,3 +35,4 @@
 
 ## 6. Manbalar
 - Vazirlar Mahkamasining 2019-yil 4-oktabrdagi 846-son qarori, 1-ilova — https://lex.uz/docs/-4543266
+- [4] Sadriddin Ayniy uy-muzeyi (Samarqand muzey-qo'riqxonasi) — https://samarkandmuseum.uz/en/muzei-dlya-menyu/house-museum-of-sadriddin-ayni

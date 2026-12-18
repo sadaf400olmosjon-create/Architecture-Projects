@@ -9,9 +9,11 @@
 - **Mulk huquqi:** Davlat mulki.
 
 ## 2. Tarixiy ma'lumot
-- Qachon va kim tomonidan qurilgan?
-- Qanday o'zgarishlarni boshidan kechirgan?
-- Avvalgi restavratsiyalar (yili, kim bajargan):
+- **Ochiq manbalarda topilgani:** 1977-yilgi byust, uning muallifi va o'rnatilish tarixi haqida ochiq manba topilmadi.
+- **Bog'liq ma'lumot:** byust ro'yxatda Ayniy uy-muzeyi manzilida (Registon ko'chasi, 7-uy) ko'rsatilgan [4]. Haykaltarosh Omar Eldarovning Ayniyga bag'ishlangan ishlari bor, lekin ular Dushanbedagi 1978-yilgi memorial ansamblga tegishli, Samarqanddagi byust deb tasdiqlanmagan [7].
+- **Qayerdan qidirish kerak?** Samarqand davlat muzey-qo'riqxonasi arxivi, 1977-yilgi Samarqand mahalliy matbuoti, Ayniy tavalludining 100 yilligi (1978) munosabati bilan chop etilgan nashrlar.
+
+> Ochiq manbalar asosida, 2026-12-18. Har bir fakt asl manbadan tekshirilishi kerak.
 
 ## 3. Hozirgi holati
 - Konstruksiyalar:
@@ -33,3 +35,5 @@
 
 ## 6. Manbalar
 - Vazirlar Mahkamasining 2019-yil 4-oktabrdagi 846-son qarori, 1-ilova — https://lex.uz/docs/-4543266
+- [4] Sadriddin Ayniy uy-muzeyi (Samarqand muzey-qo'riqxonasi) — https://samarkandmuseum.uz/en/muzei-dlya-menyu/house-museum-of-sadriddin-ayni
+- [7] Omar Eldarov (Soviet Art) — https://soviet-art.ru/soviet-sculptor-omar-eldarov/
